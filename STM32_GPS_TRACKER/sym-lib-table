@@ -1,0 +1,7 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "AO3407A") (type "KiCad") (uri "C:/Users/karth/Downloads/AO3407A/AO3407A.kicad_sym") (options "") (descr ""))
+	(lib (name "U.FL-R-SMT-1_60_") (type "KiCad") (uri "C:/Users/karth/Downloads/U.FL-R-SMT-1_60_/U.FL-R-SMT-1_60_.kicad_sym") (options "") (descr ""))
+	(lib (name "U.FL-R-SMT-1") (type "KiCad") (uri "C:/Users/karth/Downloads/U.FL-R-SMT-1/U.FL-R-SMT-1.kicad_sym") (options "") (descr ""))
+	(lib (name "SIM808") (type "KiCad") (uri "C:/Users/karth/Downloads/SIM808/SIM808.kicad_sym") (options "") (descr ""))
+)

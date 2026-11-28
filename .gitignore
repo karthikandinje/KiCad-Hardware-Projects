@@ -1,0 +1,6 @@
+﻿*.kicad_prl
+*.lck
+fp-info-cache
+**/.history/
+**/*-backups/
+**/_restore_backup_*/
