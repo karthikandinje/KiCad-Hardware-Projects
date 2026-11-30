@@ -41,3 +41,7 @@ are identified with appropriate attribution.
 
 GitHub: https://github.com/karthikandinje
 
+
+## Additional Projects
+
+- [Sine Wave Inverter – Reference Study](./Sine-Wave-Inverter-Study/)
