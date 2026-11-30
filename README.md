@@ -1,4 +1,4 @@
-﻿# Electronics & KiCad Hardware Portfolio
+# Electronics & KiCad Hardware Portfolio
 
 Welcome to my electronics and PCB design portfolio.
 
@@ -19,6 +19,7 @@ schematic capture, power electronics, motor control and embedded systems.
 | 8 | STM32 GPS Tracker |
 | 9 | Transformerless Power Supply |
 | 10 | USB to UART Converter |
+| 11 | [Sine Wave Inverter](./Sinewaveinverter/) |
 
 ## Tools
 

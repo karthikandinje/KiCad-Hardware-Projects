@@ -1,0 +1,7 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "FR207G") (type "KiCad") (uri "C:/Users/karth/Downloads/FR207G") (options "") (descr ""))
+	(lib (name "B2B-XH-A__LF__SN_") (type "KiCad") (uri "C:/Users/karth/Downloads/B2B-XH-A__LF__SN_") (options "") (descr ""))
+	(lib (name "NXRT15WB333JA3A016") (type "KiCad") (uri "C:/Users/karth/Downloads/NXRT15WB333JA3A016") (options "") (descr ""))
+	(lib (name "WA-MTAB") (type "KiCad") (uri "C:/Users/karth/Downloads/WA-MTAB") (options "") (descr ""))
+)
